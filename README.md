@@ -17,4 +17,4 @@ A small console application, written as a university project, for managing a doc
 
 ## How to run
 
-Open `projet_py.ipynb` in Jupyter and run the cells in order. Python 3 standard library only.
+Open `projet_py.ipynb` in Jupyter and run the cells in order. Requires Python 3 with `numpy` and `matplotlib`.
